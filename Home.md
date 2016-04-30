@@ -1,7 +1,8 @@
 Welcome to the Teaching Fractions : Assistant tool wiki!
 
-Motivation
-Fraction representation is not an easy task for mathematics teacher.
+Motivation  
+
+-Fraction representation is not an easy task for mathematics teacher.
 
 Goals  
 
